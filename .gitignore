@@ -1,0 +1,15 @@
+# Godot 4
+.godot/
+
+# Godot 3 compatibility
+.import/
+
+# Exports/builds
+build/
+dist/
+exports/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.tmp
